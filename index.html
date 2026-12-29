@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#4a1018">
+    <meta name="description" content="Sebuah kejutan kecil untuk hari ulang tahunmu.">
+    <title>Selamat Ulang Tahun!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="page curtain-page is-active" id="pembuka" aria-labelledby="birthday-title">
+        <div class="curtain-fold curtain-left" aria-hidden="true"></div>
+        <div class="curtain-fold curtain-right" aria-hidden="true"></div>
+        <span class="confetti confetti-one" aria-hidden="true">✦</span>
+        <span class="confetti confetti-two" aria-hidden="true">✿</span>
+        <span class="confetti confetti-three" aria-hidden="true">♥</span>
+        <canvas class="birthday-sparkles" aria-hidden="true"></canvas>
+        <div class="opening-copy">
+          <div class="age-lockup">
+            <span class="age-number reveal reveal-left age-one">1</span>
+            <div class="opening-portrait reveal reveal-down">
+              <div class="portrait-image photo-slot">
+                <img src="lumimi.jpeg" alt="Foto yang berulang tahun">
+                <span class="photo-placeholder" aria-hidden="true">♡</span>
+              </div>
+            </div>
+            <img class="portrait-party-hat reveal reveal-down" src="topi-pesta.png" alt="" aria-hidden="true">
+            <span class="age-number reveal reveal-right age-seven">7</span>
+          </div>
+          <h1 id="birthday-title" class="opening-title reveal reveal-center">Happy<br><span>Birthday</span></h1>
+          <p class="opening-subtitle reveal reveal-up">Kado Kecil untuk Ade ♡</p>
+        </div>
+        <a class="button button-light bottom-button intro-button" href="#ucapan">Open <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="page scrapbook-page" id="ucapan" aria-labelledby="note-title" aria-hidden="true" inert>
+        <div class="scrapbook">
+          <span class="binder binder-one" aria-hidden="true"></span>
+          <span class="binder binder-two" aria-hidden="true"></span>
+          <span class="binder binder-three" aria-hidden="true"></span>
+          <div class="note-copy reveal reveal-left">
+            <p class="page-kicker">HAPPY SWEET SEVENTEEN</p>
+            <h2 class="age-heading" id="note-title">17<span>🎂</span></h2>
+            <p class="handwritten">Happy birthday, Ade! Semoga hari ini seindah senyummu. Terima kasih sudah berteman baik dengan kaka. Whatever happens, I'll always be here for you. Terus melangkah dengan yakin ya, trust that everything will be fine. Kaka selalu ada buat dd kapan pun dd butuh, kaka temani ade disini ya. disamping lomy ♡</p>
+          </div>
+          <div class="memory-card reveal reveal-right">
+            <span class="tape" aria-hidden="true"></span>
+            <span class="memory-tag">favorite person</span>
+            <div class="memory-photo photo-slot">
+              <img src="ini%20lumi.jpeg" alt="Kenangan favorit">
+              <span class="photo-placeholder" aria-hidden="true">♡<small>foto kenangan</small></span>
+            </div>
+            <p>dd lomy</p>
+            <span class="sticker star-sticker" aria-hidden="true">✦</span>
+            <span class="sticker heart-sticker" aria-hidden="true">♡</span>
+          </div>
+        </div>
+        <a class="button button-light bottom-button" href="#lagu">Next <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="page song-page" id="lagu" aria-labelledby="song-title" aria-hidden="true" inert>
+        <div class="curtain-fold curtain-left" aria-hidden="true"></div>
+        <div class="curtain-fold curtain-right" aria-hidden="true"></div>
+        <span class="confetti confetti-one" aria-hidden="true">✦</span>
+        <span class="confetti confetti-two" aria-hidden="true">✿</span>
+        <span class="confetti confetti-three" aria-hidden="true">♡</span>
+        <h2 class="song-heading reveal reveal-down" id="song-title">Our Song</h2>
+        <div class="polaroid polaroid-one reveal reveal-left">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="polaroid-image photo-slot">
+            <img src="foto 3.jpeg" alt="Foto kenangan pertama">
+            <span class="photo-placeholder" aria-hidden="true">♡<small>foto kenangan</small></span>
+          </div>
+        </div>
+        <div class="polaroid polaroid-two reveal reveal-up">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="polaroid-image photo-slot">
+            <img src="foto 1.jpeg" alt="Foto kenangan berdua">
+            <span class="photo-placeholder" aria-hidden="true">♡<small>foto kenangan</small></span>
+          </div>
+        </div>
+        <div class="polaroid polaroid-three reveal reveal-right">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="polaroid-image photo-slot">
+            <img src="foto 2.jpeg" alt="Foto kenangan kedua">
+            <span class="photo-placeholder" aria-hidden="true">♡<small>foto kenangan</small></span>
+          </div>
+        </div>
+        <div class="song-card reveal reveal-up">
+          <span class="tape" aria-hidden="true"></span>
+          <p class="song-label">DARI KAKAMOON</p>
+          <h3>untuk adeku ♡</h3>
+          <div class="youtube-player">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/GaDFArGvyZ8?rel=0"
+              title="Our Song - video YouTube"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <p class="song-dedication">lagu untuk adee, play sampe akhir ya!<br>semoga ade suka pilihan lagu ini.</p>
+        </div>
+        <a class="button button-light bottom-button" href="#hadiah">End <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="page gift-page" id="hadiah" aria-labelledby="gift-title" aria-hidden="true" inert>
+        <div class="gift-content">
+          <p class="eyebrow gift-eyebrow"><span aria-hidden="true">✦</span> DARI KAKAMOON <span aria-hidden="true">✦</span></p>
+          <h2 id="gift-title">Bunga lily <span>untuk adeku</span></h2>
+          <p class="gift-message">Biar cantiknya bunga ini mengingatkanmu betapa berharganya kamu.</p>
+          <div class="bouquet-scene">
+            <span class="glow-orb orb-one" aria-hidden="true"></span>
+            <span class="glow-orb orb-two" aria-hidden="true"></span>
+            <span class="sparkle sparkle-a" aria-hidden="true">✦</span>
+            <span class="sparkle sparkle-b" aria-hidden="true">✧</span>
+            <span class="sparkle sparkle-c" aria-hidden="true">·</span>
+            <div class="video-placeholder">
+              <span class="video-placeholder-icon" aria-hidden="true">▶</span>
+              <strong>Video buket lily-mu akan tampil di sini</strong>
+              <span>Pastikan <code>lily.mp4</code> ada di folder website ini.</span>
+            </div>
+            <video class="bouquet-video" controls autoplay muted loop playsinline preload="metadata" aria-label="Video animasi buket lily dari Python">
+              <source src="lily.mp4" type="video/mp4">
+              Browser kamu belum mendukung video.
+            </video>
+          </div>
+          <a class="button button-outline" href="#pembuka"><span aria-hidden="true">↻</span> Ulangi kejutan</a>
+        </div>
+        <span class="gift-footer">Happy Sweet Seventeen! Berbahagia Selalu, sayangku. <span aria-hidden="true">♡</span></span>
+      </section>
+    </main>
+  </body>
+</html>
